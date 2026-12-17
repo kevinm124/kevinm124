@@ -7,6 +7,7 @@ Computer Science & Informatics student from Slovenia with hands-on experience in
 **Hardware** &nbsp; `PC building` · `Diagnostics` · `IT support`
 
 **⚡ Highlights**
+- [**GymManager**](https://github.com/kevinm124/GymManager) — desktop app for gym management with C# and SQLite: memberships, class bookings, QR kiosk check-in and phone sign-in
 - [**CarRental**](https://github.com/kevinm124/CarRental) — desktop app for car rental management with C# and SQLite
 - [**DealScore**](https://github.com/kevinm124/Car-deal-score-extension) — Chrome extension that scores used-car deals on avto.net, with EU price comparison and known-issue checks
 - [**TLDR-Everything**](https://github.com/kevinm124/TLDR-Everything) — summaries and action items from PDFs, links and YouTube videos
